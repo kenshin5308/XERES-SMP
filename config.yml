@@ -1,0 +1,86 @@
+# -------------------------------------------------- #
+#                  PinoyAbilities                    #
+#         by PluginCraft AI for XERES SMP            #
+# -------------------------------------------------- #
+
+# General settings for the plugin.
+settings:
+  plugin-prefix: "&8[&6PinoyAbilities&8] &r"
+  # Set to true to check for unique item existence (Fiesta Blade, Wrath Mace) when crafting.
+  # WARNING: This check only applies to online players' inventories. It does not check chests, item frames, or offline players.
+  enforce-unique-items: true
+
+# All plugin messages. Use '&' for color codes.
+messages:
+  reload: "&aPinoyAbilities configuration and recipes have been reloaded."
+  no-permission: "&cYou do not have permission to use this command."
+  player-not-found: "&cThat player could not be found."
+  item-given: "&dGave {player} &fa {item}&d."
+  give-usage: "&cUsage: /pa give <item_name> [player]"
+  unknown-item: "&cUnknown item: {item}"
+  inventory-full: "&c{player}'s inventory is full."
+
+# Settings for Lapu-Lapu's Wrath
+lapu-lapus-wrath:
+  enabled: true
+  item-name: "&c&lLapu-Lapu's Wrath"
+  item-lore:
+    - "&7Channeling the spirit of Lapu-Lapu,"
+    - "&7defender of Mactan."
+    - ""
+    - "&6Ability: Divine Retribution &e&lRIGHT CLICK"
+    - "&7Unleashes a devastating shockwave."
+  # Cooldown in seconds for the shockwave ability.
+  cooldown: 600 # 10 minutes
+  # Radius of the shockwave in blocks.
+  shockwave-radius: 8.0
+  # Damage dealt by the shockwave.
+  shockwave-damage: 15.0
+  # Knockback strength of the shockwave.
+  knockback-strength: 2.5
+  # Duration of the wielder's buffs in seconds.
+  buff-duration: 20
+  # Strength level applied to the wielder. (Vanilla Strength II is level 1)
+  strength-level: 2 # This will be Strength III
+  # Resistance level applied to the wielder. (Vanilla Resistance IV is level 3)
+  resistance-level: 4 # This will be Resistance V
+  # Crafting recipe for the Wrath Mace.
+  # Requires a Smithing Table with a Netherite Upgrade Template.
+  recipe:
+    base: "MACE"
+    addition: "NETHERITE_BLOCK"
+  # Messages
+  ability-used: "&aYou have unleashed &c&lLapu-Lapu's Wrath&a!"
+  on-cooldown: "&cThe mace is still recharging! &7({time}s remaining)"
+  craft-failed-exists: "&cThe &c&lWrath Mace&c already exists in this world! Only one may be forged."
+
+# Settings for Fiesta Fury
+fiesta-fury:
+  enabled: true
+  item-name: "&e&lFiesta Blade"
+  item-lore:
+    - "&7A blade pulsating with festive energy."
+    - ""
+    - "&6Ritual: Fiesta Fury &e&lON CRAFT"
+    - "&7Grants a temporary surge of power."
+  # Cooldown in minutes before the Fiesta Fury ritual can be performed again by anyone.
+  ritual-cooldown: 30
+  # Duration of the buffs in seconds.
+  buff-duration: 120 # 2 minutes
+  # Attack boost level (Strength). (Strength II is level 1)
+  strength-level: 1 # This will be Strength II
+  # Crafting recipe for the Fiesta Blade.
+  recipe:
+    shape:
+      - "ABA"
+      - "CDC"
+      - "ABA"
+    ingredients:
+      A: "GOLD_BLOCK"
+      B: "FIREWORK_ROCKET"
+      C: "NOTE_BLOCK"
+      D: "NETHERITE_SWORD"
+  # Messages
+  ritual-triggered: "&e&lFiesta Fury! &a{player} has crafted the &e&lFiesta Blade&a and unleashed a wave of celebration!"
+  ritual-on-cooldown: "&cThe festive energies are dormant. The Fiesta Fury ritual cannot be performed for another {time}m."
+  craft-failed-exists: "&cThe &e&lFiesta Blade&c already exists in this world! Only one may be forged."

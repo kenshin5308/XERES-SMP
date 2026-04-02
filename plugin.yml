@@ -1,0 +1,20 @@
+name: PinoyAbilities
+version: '1.0.0'
+main: com.plugincraft.pinoyabilities.PinoyAbilities
+api-version: '1.21'
+author: PluginCraft AI
+description: Pinoy-themed abilities and items for XERES SMP.
+
+commands:
+  pinoyabilities:
+    description: Main command for the PinoyAbilities plugin.
+    aliases: [pa, pabilities]
+    usage: /<command> [reload|give]
+
+permissions:
+  pinoyabilities.admin:
+    description: Grants access to all admin commands for PinoyAbilities.
+    default: op
+  pinoyabilities.user:
+    description: Grants access to all user-based abilities.
+    default: true
